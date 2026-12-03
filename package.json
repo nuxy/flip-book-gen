@@ -41,9 +41,5 @@
     "@node-minify/uglify-js": "^11.1.0",
     "eslint": "^9.39.5",
     "sass": "^1.108.2"
-  },
-  "overrides": {
-    "braces": "3.0.3",
-    "got": "^12.0.0"
   }
 }
