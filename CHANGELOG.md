@@ -13,3 +13,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 - Fixed `border-radius` image overflow
 - Added corner image Photoshop layers
 - Include cover.png with release
+
+## [0.1.2] - 2026-12-07
+
+- Upgraded outdated NPM packages
+- NPM security updates
