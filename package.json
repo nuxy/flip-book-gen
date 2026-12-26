@@ -9,7 +9,7 @@
     "sass": "sass src/flip-book.scss dist/flip-book.css",
     "minify-css": "node-minify --compressor clean-css --input 'dist/flip-book.css' --output 'dist/flip-book.min.css'",
     "minify-js": "node-minify --compressor uglify-js --input 'dist/flip-book.js' --output 'dist/flip-book.min.js'",
-    "prepack": "npm run build",
+    "prepack": "npm run lint && npm run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
