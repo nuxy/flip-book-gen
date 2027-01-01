@@ -110,7 +110,7 @@ This package is maintained under the [Semantic Versioning](https://semver.org) g
 
 This package is distributed in the hope that it will be useful, but without any warranty; without even the implied warranty of merchantability or fitness for a particular purpose.
 
-_flip-book-gen_ is provided under the terms of the [MIT license](http://www.opensource.org/licenses/mit-license.php)
+_flip-book-gen_ is provided under the terms of the [MIT license](https://opensource.org/license/mit)
 
 Steamboat Willie is a creative work by [Walt Disney](https://thewaltdisneycompany.com/news/mickey-mouse-95-anniversary-steamboat-willie-script) now in the public domain.
 

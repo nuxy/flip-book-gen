@@ -2,9 +2,9 @@
  *  flip-book-gen
  *  Create an interactive flip book from a group of images.
  *
- *  Copyright 2026, Marc S. Brooks (https://mbrooks.info)
+ *  Copyright 2026-2027, Marc S. Brooks (https://mbrooks.info)
  *  Licensed under the MIT license:
- *  http://www.opensource.org/licenses/mit-license.php
+ *  https://opensource.org/license/mit
  */
 
 'use strict';
