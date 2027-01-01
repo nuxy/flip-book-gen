@@ -26,3 +26,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 - Upgraded SASS to v2 major release
 - Removed @babel/core (bundled with CLI)
 - Removed unused preset/configuration
+
+## [0.2.1] 2027-01-01
+
+- Fixed error (missing Babel config)
+- Updated copyright year / license URL 
